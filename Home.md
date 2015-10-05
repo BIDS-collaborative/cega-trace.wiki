@@ -1,9 +1,9 @@
 ## CEGA-Trace Project
 Please feel free to add pages and make updates or corrections. 
 
-[Meeting Notes|] - record of group meetings
+[Meeting Notes](Meeting Notes) - record of group meetings
 
-[Literature|] - references to literature & resources
+[Literature](Literature) - references to literature & resources
 
 
 ### Contributors
