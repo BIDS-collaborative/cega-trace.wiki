@@ -13,4 +13,4 @@ Name  | github handle  | bio
 Dav Clark | @davclark | Data scientist with D-Lab & BIDS
 Temina Madon | @tmadon | Research staff at CEGA
 Woojin Jung | @renai33 | Grad student in Social Welfare
-Add your name here | | 
+Xavier Xiao | @XavierXiao | Junior in math and statistics
