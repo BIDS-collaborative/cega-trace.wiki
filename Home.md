@@ -1,0 +1,16 @@
+# CEGA-Trace Project
+Please feel free to add pages and make updates or corrections. 
+
+Meeting Notes - record of group meetings
+
+Literature - references to literature & resources
+
+
+## Contributors
+
+Name  | github handle  | bio
+--- | --- | ---
+Dav Clark | @davclark | Data scientist with D-Lab & BIDS
+Temina Madon | @tmadon | Research staff at CEGA
+Woojin Jung | @renai33 | Grad student in Social Welfare
+Add your name here | | 
