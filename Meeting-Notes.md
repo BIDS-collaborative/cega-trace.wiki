@@ -1,5 +1,8 @@
-[Meeting 1|Meeting 1]
-[Meeting 2|Meeting 2]
+[Meeting 1][Meeting 1]
+[Meeting 2][Meeting 2]
+
+### Meeting 2 ###
+TBD
 
 ### Meeting 1 ###
 October 2, 2015
