@@ -12,8 +12,8 @@ Here are a couple of guidelines for systematic review of academic studies in the
 
 ### Cash Transfers 
 
-[The Economist: a quick read](http://www.economist.com/news/international/21588385-giving-money-directly-poor-people-works-surprisingly-well-it-cannot-deal) 
-[Review of schooling outcomes for UCTs/CCTs](http://www.campbellcollaboration.org/lib/project/218/) 
-[Results for Development Review](http://r4d.dfid.gov.uk/PDF/Articles/cash-transfers-literature-review.pdf) 
-[World Bank Volume on CCTs](https://openknowledge.worldbank.org/bitstream/handle/10986/2597/476030PUB0Cond101Official0Use0Only1.pdf?sequence=1) 
-[History of Cash Transfers](http://ejournal.narotama.ac.id/files/North-South%20knowledge%20sharing%20on%20incentive-based%20conditional%20cash%20transfer%20programs.pdf) 
+[The Economist: a quick read](http://www.economist.com/news/international/21588385-giving-money-directly-poor-people-works-surprisingly-well-it-cannot-deal)  
+[Review of schooling outcomes for UCTs/CCTs](http://www.campbellcollaboration.org/lib/project/218/)  
+[Results for Development Review](http://r4d.dfid.gov.uk/PDF/Articles/cash-transfers-literature-review.pdf)  
+[World Bank Volume on CCTs](https://openknowledge.worldbank.org/bitstream/handle/10986/2597/476030PUB0Cond101Official0Use0Only1.pdf?sequence=1)  
+[History of Cash Transfers](http://ejournal.narotama.ac.id/files/North-South%20knowledge%20sharing%20on%20incentive-based%20conditional%20cash%20transfer%20programs.pdf)  
