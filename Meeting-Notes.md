@@ -1,12 +1,12 @@
-[Meeting 1](Meeting 1)
-[Meeting 2](Meeting 2)
+[Meeting 1](meeting-1)  
+[Meeting 2](meeting-2)  
 
 ### Meeting 2 ###
-TBD
+TBD  
 
 ### Meeting 1 ###
-October 2, 2015
-Participants: Dav, Garret, Jack (Jiangjie), Temina, Woojin, Xavier (Zhisheng), Yang, Zhichao
+October 2, 2015  
+Participants: Dav, Garret, Jack (Jiangjie), Temina, Woojin, Xavier (Zhisheng), Yang, Zhichao  
 
 **Required Skills** 
 + Hitting urls
