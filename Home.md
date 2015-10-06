@@ -15,3 +15,4 @@ Temina Madon | @tmadon | Research staff at CEGA
 Woojin Jung | @renai33 | Grad student in Social Welfare
 Xavier Xiao | @XavierXiao | Junior in math and statistics
 Jiangjie Man (Jack) | @manjiangjie | Senior in CS
+Yang Zhou (John) | @YangZhou0417 | Senior in EECS
