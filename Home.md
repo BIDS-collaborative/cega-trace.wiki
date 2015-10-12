@@ -1,5 +1,5 @@
 ## CEGA-Trace Project
-Please feel free to add pages and make updates or corrections. 
+Please feel free to add pages and make updates or corrections. Weekly meetings are 2-3 pm on Tuesdays. 
 
 [Meeting Notes](Meeting Notes) - record of group meetings
 
