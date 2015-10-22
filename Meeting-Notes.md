@@ -1,6 +1,6 @@
 [Meeting 1](#meeting-1)  
 [Meeting 2](#meeting-2)  
-[Course Update](#update-1)  
+[Course Update 1](#update-1)  
 
 ### Update 1 ###
 October 22, 2015  
