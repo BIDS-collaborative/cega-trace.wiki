@@ -2,8 +2,8 @@
 [Meeting 2](#meeting-2)  
 
 ### Meeting 2 ###
-October 22, 2015
-Participants: HM course attendees
+October 22, 2015  
+Participants: HM course attendees  
 Topic: Feedback on Slide Deck
 
 **Research Questions**
