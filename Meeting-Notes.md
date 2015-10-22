@@ -8,8 +8,9 @@ Participants: HM course attendees
 Topic: Feedback on Slide Deck
 
 **Research Questions**
-+ Examine variation in "networks of influence" across agencies (e.g. which studies are cited in World Bank or DFID reports-- agencies with strong technical capacity-- versus USAID-- which traditionally has weak technical capacity)
++ Examine variation in "networks of influence" across agencies (e.g. which studies are cited in World Bank or DFID reports-- agencies with strong technical capacity-- versus USAID-- which traditionally has weak technical capacity) [Dav]
 + To what extent is an agency "dominated" by a few influential scholars? 
++ Team wants to identify the academic studies that have been most "influential" in the research community. But there are existing databases to pull citation networks for academic publications - no need to independently carry out this step. [Dav]
 
 ### Meeting 2 ###
 October 16, 2015  
