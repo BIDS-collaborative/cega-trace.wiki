@@ -5,6 +5,7 @@ Please feel free to add pages and make updates or corrections. Weekly meetings a
 
 [Literature](Literature) - references to literature & resources
 
+[Google Drive](https://drive.google.com/open?id=0B9tHcQuMozKuaWFtQ3BKbHBEZzA) - Google docs repo
 
 ### Contributors
 
