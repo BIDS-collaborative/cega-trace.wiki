@@ -2,7 +2,13 @@
 [Meeting 2](#meeting-2)  
 
 ### Meeting 2 ###
-TBD  
+October 22, 2015
+Participants: HM course attendees
+Topic: Feedback on Slide Deck
+
+**Research Questions**
++ Examine variation in "networks of influence" across agencies (e.g. which studies are cited in World Bank or DFID reports-- agencies with strong technical capacity-- versus USAID-- which traditionally has weak technical capacity)
++ To what extent is an agency "dominated" by a few influential scholars? 
 
 ### Meeting 1 ###
 October 2, 2015  
