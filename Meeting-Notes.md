@@ -1,6 +1,10 @@
 [Meeting 1](#meeting-1)  
 [Meeting 2](#meeting-2)  
 [Course Update 1](#update-1)  
+[Meeting 3](#meeting-3)
+
+### Meeting 3 ###
+John to add notes here. 
 
 ### Update 1 ###
 October 22, 2015  
