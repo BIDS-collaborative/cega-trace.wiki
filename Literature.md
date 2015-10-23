@@ -2,7 +2,7 @@
 [Cash Transfers](#Cash Transfers) 
 
 ### Systematic Reviews 
-Here are a couple of guidelines for systematic review of academic studies in the social sciences. Most of them focus on heath outcomes, although they can be applied to studies of economic outcomes. 
+Here are a couple of guidelines for systematic review of academic studies in the social sciences. Most of them focus on health outcomes, although they can be applied to studies of economic outcomes. 
 
 + PRISMA-P (comprehensive guideline for systematic review of intervention studies, including review protocols and reporting checklists): http://www.bmj.com/content/349/bmj.g7647.long
 
