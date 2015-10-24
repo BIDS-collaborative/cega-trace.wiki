@@ -3,8 +3,47 @@
 [Course Update 1](#update-1)  
 [Meeting 3](#meeting-3)
 
-### Meeting 3 ###
-John to add notes here. 
+### Meeting 3
+October 23, 2015  
+Participants: Dav, Temina, Woojin Jung, Xavier Xiao, Jiangjie Man (Jack), Yang Zhou (John), Zhichao Yang, Wing In Ng
+
+####Next steps
++ Collectively identify keywords for a more "systematic" review of the academic literature:
+    > methods (like regression discontinuity, randomized trial, difference-in-difference); 
+
+    > content (CCTs in developing countries; look sectors/outcomes like health, education, social counseling,
+vocational training, etc.)
+
++ Define the search combinations/restrictions -- e.g. {CCT, methods(*)}
+
++ Speak with UCB Library Data Lab about more useful searching databases
++ carry out Web of Knowledge search; download hits for keywords identified in systematic review (text files)
++ As searches are carried out, create Google Sheet for sharing results-- with checkpointing (Google -> CSV -> Git)
+
++ extract procedure steps of finding datas and automatic
+
+####First Pass
+1) Ask WB library for text version of Policy Reports database (Temina)
+
+2) ALL: 
+> a.Play with keyword searches on existing online databases (e.g. World Bank, dec.usaid.gov, etc). 
+
+> b.Identify the web-based data available for policy reports, i.e. what information we'd want to pull into a table (e.g. authors, agency, date, ISBN, references/citations, etc). 
+
+> c.Share your results by adding to Google Sheets, but "checkpoint" by exporting to CSV and uploading to Git.
+
+3) Poke around http://aiddata.org for budget data. (note: OECD DB only has CRS codes, while Aiddata has richer project data)
+
+####sources to look for datas
+  http://www.researchgate.net/post/Google_scholar_for_systematic_reviews_what_limit_on_search_returns
+  http://academic.research.microsoft.com/About/Help.htm
+  
+####Ideas
++ Building network between authors who are having strong effect in cash transfer field.
++ Finding connection between budget and number of published papers
+
+
+
 
 ### Update 1 ###
 October 22, 2015  
