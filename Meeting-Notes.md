@@ -44,6 +44,8 @@ vocational training, etc.)
   Web of science:
 https://apps.webofknowledge.com/UA_GeneralSearch_input.do?product=UA&search_mode=GeneralSearch&SID=4B1oocZSHuVy33CMUlf&preferencesSaved=
 
+Aid data:http://aiddata.org/
+
 ####Ideas
 + Building network between authors who are having strong effect in cash transfer field.
 + Finding connection between budget and number of published papers
