@@ -34,10 +34,16 @@ vocational training, etc.)
 
 3) Poke around http://aiddata.org for budget data. (note: OECD DB only has CRS codes, while Aiddata has richer project data)
 
-####sources to look for datas
-  http://www.researchgate.net/post/Google_scholar_for_systematic_reviews_what_limit_on_search_returns
-  http://academic.research.microsoft.com/About/Help.htm
+####Sources to look for datas
+  ResearchGate:http://www.researchgate.net/post/Google_scholar_for_systematic_reviews_what_limit_on_search_returns
   
+  http://academic.research.microsoft.com/About/Help.htm
+
+  https://dec.usaid.gov/dec/home/Default.aspx
+
+  Web of science:
+https://apps.webofknowledge.com/UA_GeneralSearch_input.do?product=UA&search_mode=GeneralSearch&SID=4B1oocZSHuVy33CMUlf&preferencesSaved=
+
 ####Ideas
 + Building network between authors who are having strong effect in cash transfer field.
 + Finding connection between budget and number of published papers
