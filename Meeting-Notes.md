@@ -37,6 +37,9 @@ Use https://openknowledge.worldbank.org/community-list  to find the different cl
 + Perform text mining to extract information from Planning & Budget and Project evaluation reports
 + Look at all WB annual development reports from 1997-2015 and extract information 
 
+See more details on:
+https://drive.google.com/open?id=0B9tHcQuMozKub1dZSTBuQWE5R3c
+
 
 ### Meeting 3
 October 23, 2015  
@@ -86,8 +89,6 @@ Aid data:http://aiddata.org/
 + Finding connection between budget and number of published papers
 
 
-
-
 ### Update 1 ###
 October 22, 2015  
 Participants: HM course attendees  
@@ -98,6 +99,7 @@ Topic: Feedback on Slide Deck
 + To what extent is an agency "dominated" by a few influential scholars? 
 + Team wants to identify the academic studies that have been most "influential" in the research community. But there are existing databases to pull citation networks for academic publications - no need to independently carry out this step. [Dav]
 + Need to define the scale for this pilot-- how many agencies, publications, reports to be included in the analysis? 
+
 
 ### Meeting 2 ###
 October 16, 2015  
@@ -116,6 +118,7 @@ Teammates had a short meeting today and we have made some notes:
 **Some questions for Dav:**  
 1. Given that most of the material we find might in pdf form and in order to scrap the certain contents including the writer's name, published date, paper name in the reference part of the material, we might need help from you to give us some help on how to do that.  
 2. Is there any ways that we can make our final research outcomes become a more visualization? (e.g. some techniques enable us to build a network plot about the connection of citations between the Journals & Reports we find)
+
 
 ### Meeting 1 ###
 October 2, 2015  
