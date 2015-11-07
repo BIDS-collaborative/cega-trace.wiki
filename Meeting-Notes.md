@@ -20,6 +20,7 @@ Relevance = time gap/ year gap between research report and policy report
 Using Aid-data, we first find the correlation/mapping between countries with large volume of  research and the amount of CCT funding , then find whether countries having more CCT funds will lead to research in elsewhere, i.e. neighboring countries or other parts of a big country, thus increasing the coverage of CCT research and possibly influence policy and project management.  
 
 **More on Stage I**
+
 Important to find path of influence of : 
 
 [Academic Research] Research on Impact evaluation of CCT  -> World Bank Policy Report & WB development report  -> Policy-oriented research  ->  Planning & Budget  ->  Guidelines & tools  -> Project WB evaluation reports  ;
@@ -31,13 +32,10 @@ Project WB evaluation reports can be found under Annual Reports & Independent Ev
 Key components of the Academic Research papers database: Author last name, year of publication, country, paper title, keywords
 Optional ones: evaluation method, funding source, implementing countries
 
-For Now:
-
--Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
-
--Perform text mining to extract information from Planning & Budget and Project evaluation reports
-
--Look at all WB annual development reports from 1997-2015 and extract information 
+####For Now:
++ Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
++Perform text mining to extract information from Planning & Budget and Project evaluation reports
++Look at all WB annual development reports from 1997-2015 and extract information 
 
 
 ### Meeting 3
