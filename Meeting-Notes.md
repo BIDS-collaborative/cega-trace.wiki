@@ -2,6 +2,37 @@
 [Meeting 2](#meeting-2)  
 [Course Update 1](#update-1)  
 [Meeting 3](#meeting-3)
+[Meeting 4](#meeting-4)
+
+###Meeting 4
+November 6,2015
+Participants: Woojin Jung, Xavier Xiao, Jiangjie Man (Jack), Yang Zhou (John), Zhichao Yang, Wing In Ng
+Skype: Temina, Fiona
+
+**Further details on the Outline**
+For 3. Research Questions and Hypothesis , here’s a further explanation of 3.1. and 3.2  
+3.1 (stage I of our research )
+ “What is the pattern of research uptake into policy and practice, using theh case of CCT impact evaluation and the world bank policy documents? By analyzing the frequency, relevance and distribution of academic articles cited by policy reports, we look for strong evidence…” 
+Frequency = how many research paper are cited
+Relevance = time gap/ year gap between research report and policy report
+3.2 (stage II of our research) 
+Using Aid-data, we first find the correlation/mapping between countries with large volume of  research and the amount of CCT funding , then find whether countries having more CCT funds will lead to research in elsewhere, i.e. neighboring countries or other parts of a big country, thus increasing the coverage of CCT research and possibly influence policy and project management.  
+
+**More on Stage I**
+Important to find path of influence of  
+[Academic Research] Research on Impact evaluation of CCT      World Bank Policy Report & WB development report   Policy-oriented research    Planning & Budget    Guidelines & tools   Project WB evaluation reports  ;
+The idea is that project WB evaluation reports should lead to new policy, then going through another planning & budget and guidelines & tools, producing another project WB evaluation report. And this second evaluation report will lead to another policy, forming a cycle.
+Use https://openknowledge.worldbank.org/community-list  to find the different class of reports:
+Planning & Budget report can be found under Economic and Sector Work (ESW) Studies 
+Project WB evaluation reports can be found under Annual Reports & Independent Evaluations
+Key components of the Academic Research papers database:
+Author last name, year of publication, country, paper title, keywords
+Optional ones: evaluation method, funding source, implementing countries
+For Now:
+-Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
+-Perform text mining to extract information from Planning & Budget and Project evaluation reports
+-Look at all WB annual development reports from 1997-2015 and extract information 
+
 
 ### Meeting 3
 October 23, 2015  
