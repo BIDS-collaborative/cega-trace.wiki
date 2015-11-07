@@ -31,7 +31,7 @@ Project WB evaluation reports can be found under Annual Reports & Independent Ev
 Key components of the Academic Research papers database: Author last name, year of publication, country, paper title, keywords
 Optional ones: evaluation method, funding source, implementing countries
 
-For Now
+For Now:
 
 -Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
 
