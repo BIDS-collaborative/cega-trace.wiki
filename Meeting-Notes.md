@@ -21,13 +21,16 @@ Using Aid-data, we first find the correlation/mapping between countries with lar
 
 **More on Stage I**
 Important to find path of influence of : 
+
 [Academic Research] Research on Impact evaluation of CCT  -> World Bank Policy Report & WB development report  -> Policy-oriented research  ->  Planning & Budget  ->  Guidelines & tools  -> Project WB evaluation reports  ;
 The idea is that project WB evaluation reports should lead to new policy, then going through another planning & budget and guidelines & tools, producing another project WB evaluation report. And this second evaluation report will lead to another policy, forming a cycle.
-+Use https://openknowledge.worldbank.org/community-list  to find the different class of reports:
+
+Use https://openknowledge.worldbank.org/community-list  to find the different class of reports:
 Planning & Budget report can be found under Economic and Sector Work (ESW) Studies 
 Project WB evaluation reports can be found under Annual Reports & Independent Evaluations
 Key components of the Academic Research papers database: Author last name, year of publication, country, paper title, keywords
 Optional ones: evaluation method, funding source, implementing countries
+
 For Now:
 -Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
 -Perform text mining to extract information from Planning & Budget and Project evaluation reports
