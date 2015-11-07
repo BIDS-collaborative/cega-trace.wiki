@@ -29,7 +29,7 @@ The idea is that project WB evaluation reports should lead to new policy, then g
 Use https://openknowledge.worldbank.org/community-list  to find the different class of reports:
 + Planning & Budget report can be found under Economic and Sector Work (ESW) Studies 
 + Project WB evaluation reports can be found under Annual Reports & Independent Evaluations
-+ Key components of the Academic Research papers database: Author last name, year of publication, country, paper title, keywords
++ Key components of the Academic Research papers database: Author last name, year of publication, country, paper title, doi, keywords
 + Optional ones: evaluation method, funding source, implementing countries
 
 ####For Now:
