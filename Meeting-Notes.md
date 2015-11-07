@@ -34,8 +34,8 @@ Optional ones: evaluation method, funding source, implementing countries
 
 ####For Now:
 + Edit and expand Academic Research dataset on Google Drive (also table 4 on p.17 and p.299 from Fiszbein et al. - 2009 - Conditional cash transfers reducing present and f.pdf ) 
-+Perform text mining to extract information from Planning & Budget and Project evaluation reports
-+Look at all WB annual development reports from 1997-2015 and extract information 
++ Perform text mining to extract information from Planning & Budget and Project evaluation reports
++ Look at all WB annual development reports from 1997-2015 and extract information 
 
 
 ### Meeting 3
