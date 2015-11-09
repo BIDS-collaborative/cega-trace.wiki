@@ -57,8 +57,8 @@ vocational training, etc.)
 + Speak with UCB Library Data Lab about more useful searching databases
 + carry out Web of Knowledge search; download hits for keywords identified in systematic review (text files)
 + As searches are carried out, create Google Sheet for sharing results-- with checkpointing (Google -> CSV -> Git)
-
-+ extract procedure steps of finding datas and automatic
++ extract procedure steps of finding datas and automate
++ Play with software that enables citation network analysis (e.g. GEPHI, http://gephi.github.io/ or tools for visuazling eigenvector centrality http://demonstrations.wolfram.com/NetworkCentralityUsingEigenvectors/)
 
 ####First Pass
 1) Ask WB library for text version of Policy Reports database (Temina)
