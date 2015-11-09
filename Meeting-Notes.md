@@ -1,7 +1,7 @@
 [Meeting 1](#meeting-1)  
 [Meeting 2](#meeting-2)  
 [Course Update 1](#update-1)  
-[Meeting 3](#meeting-3)
+[Meeting 3](#meeting-3)  
 [Meeting 4](#meeting-4)
 
 ### Meeting 4 ###
@@ -53,11 +53,10 @@ Participants: Dav, Temina, Woojin Jung, Xavier Xiao, Jiangjie Man (Jack), Yang Z
 vocational training, etc.)
 
 + Define the search combinations/restrictions -- e.g. {CCT, methods(*)}
-
 + Speak with UCB Library Data Lab about more useful searching databases
 + carry out Web of Knowledge search; download hits for keywords identified in systematic review (text files)
 + As searches are carried out, create Google Sheet for sharing results-- with checkpointing (Google -> CSV -> Git)
-+ extract procedure steps of finding datas and automate
++ Extraction procedure: steps of finding data and automating
 + Play with software that enables citation network analysis (e.g. GEPHI, http://gephi.github.io/ or tools for visuazling eigenvector centrality http://demonstrations.wolfram.com/NetworkCentralityUsingEigenvectors/)
 
 ####First Pass
