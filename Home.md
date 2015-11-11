@@ -3,7 +3,7 @@ Please feel free to add pages and make updates or corrections. Weekly meetings a
 
 [Meeting Notes](Meeting Notes) - record of group meetings
 
-[Literature](Literature) - references to literature & resources
+[Literature](Literature) - useful references for the project
 
 [Google Drive](https://drive.google.com/open?id=0B9tHcQuMozKuaWFtQ3BKbHBEZzA) - Google docs repo
 
