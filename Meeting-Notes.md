@@ -2,8 +2,8 @@
 [Meeting 2](#meeting-2)  
 [Course Update 1](#update-1)  
 [Meeting 3](#meeting-3)  
-[Meeting 4](#meeting-4)
-[Consultation](#consultation)
+[Meeting 4](#meeting-4)  
+[Consultation](#world bank consultation)  
 
 ### World Bank Consultation ###  
 November 11, 2015  
