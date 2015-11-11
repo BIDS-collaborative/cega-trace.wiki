@@ -1,10 +1,10 @@
-[Altmetrics](Altmetrics)
+[Altmetrics](Altmetrics)  
 [Systematic Reviews](Systematic-Reviews)  
 [Cash Transfers](#Cash-Transfers) 
 
 ### Altmetrics
 
-+ From a handbook on bibliometrics: http://works.bepress.com/cgi/viewcontent.cgi?article=1035&context=diana_hicks
++ From a handbook on bibliometrics (provides examples of different possible analyses):   http://works.bepress.com/cgi/viewcontent.cgi?article=1035&context=diana_hicks
 
 + Tracking citations in the New York Times: http://works.bepress.com/cgi/viewcontent.cgi?article=1041&context=diana_hicks
 
