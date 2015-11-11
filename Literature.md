@@ -1,5 +1,15 @@
-[Systematic Reviews](Systematic Reviews)  
-[Cash Transfers](#Cash Transfers) 
+[Altmetrics](Altmetrics)
+[Systematic Reviews](Systematic-Reviews)  
+[Cash Transfers](#Cash-Transfers) 
+
+### Altmetrics
+
++ Tracking citations in the New York Times: http://works.bepress.com/cgi/viewcontent.cgi?article=1041&context=diana_hicks
+
++ Author name disambiguation for bibliometrics (this is an issue noted by WB): http://works.bepress.com/cgi/viewcontent.cgi?article=1029&context=diana_hicks  
+http://www.sciencedirect.com/science/article/pii/S1751157715200259  
+
++
 
 ### Systematic Reviews 
 Here are a couple of guidelines for systematic review of academic studies in the social sciences. Most of them focus on health outcomes, although they can be applied to studies of economic outcomes. 
