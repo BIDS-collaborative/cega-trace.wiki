@@ -9,4 +9,6 @@ Here's a list of proposed hypotheses and descriptive analyses to be carried out 
 ++ Geographic dispersion: country of study, author/institution origin - do this both for original publications and citing articles
 ++ Sub-topic maps: CT studies focused on gender, schooling, health outcomes, etc. Again, for original publications and citations
 
-**Hypothesis testing**
+**Hypothesis testing**  
++ Citation networks: density of citations - are there a few "star" authors or publications that dominate the citations data set? 
++ Time series analysis: temporal correlations between original publications, citations, and CT investments ("projects")
