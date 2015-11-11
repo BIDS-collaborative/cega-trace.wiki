@@ -7,6 +7,8 @@ Please feel free to add pages and make updates or corrections. Weekly meetings a
 
 [Google Drive](https://drive.google.com/open?id=0B9tHcQuMozKuaWFtQ3BKbHBEZzA) - Google docs repo
 
+[Analyses](Analyses) - list of proposed analyses (+hypotheses)
+
 ### Contributors
 
 Name  | github handle  | bio
