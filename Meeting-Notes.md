@@ -3,9 +3,9 @@
 [Course Update 1](#update-1)  
 [Meeting 3](#meeting-3)  
 [Meeting 4](#meeting-4)  
-[Consultation](#world bank consultation)  
+[Consultation](#world-bank-consultation)  
 
-###World Bank Consultation###  
+###World Bank Consultation
 November 11, 2015  
 Participants: Jose De Buerba, Thomas Breineder, Dav Clark, Woojin Jung, Temina Madon
 
