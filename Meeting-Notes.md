@@ -5,7 +5,7 @@
 [Meeting 4](#meeting-4)  
 [Consultation](#world bank consultation)  
 
-### World Bank Consultation ###  
+###World Bank Consultation###  
 November 11, 2015  
 Participants: Jose De Buerba, Thomas Breineder, Dav Clark, Woojin Jung, Temina Madon
 
@@ -20,11 +20,11 @@ Participants: Jose De Buerba, Thomas Breineder, Dav Clark, Woojin Jung, Temina M
 + We should use Open Knowledge repository, which follows OAI protocols (with exposed meta-data): we can crawl whatever collections we are interested in. 
 
 **CEGA Follow-up**
->> Send more detail about the research our design, with a specific request about how the WB can help us.  Jose will then get a contact on Operations side for cash transfers, to help us understand where project investments are best documented. In our 1-pager, we should include hypotheses to be tested-- e.g. are there temporal correlations between research reports and Bank investments? Is influence of research dispersed (across researchers/universities), or concentrated among elites? Are there geographic correlations?
+> Send more detail about the research our design, with a specific request about how the WB can help us.  Jose will then get a contact on Operations side for cash transfers, to help us understand where project investments are best documented. In our 1-pager, we should include hypotheses to be tested-- e.g. are there temporal correlations between research reports and Bank investments? Is influence of research dispersed (across researchers/universities), or concentrated among "elites"? Are there geographic correlations?
 
 **WB Follow-up**
->> WB can develop a virtual set of content (feed) using Meta-data Harvesting Protocol, see https://www.openarchives.org/pmh/. This allows us to run a query on the WB database for specific search terms, using their meta-data (essentially we crawl the xml feed to harvest the right publications/information).  Tom will send us links for this virtual set. Unfortunately references/citations are not part of the meta-data, so we'll need to get that from the full text.
->> Jose will send links to work by Leiden, DEC, Altmetric. He can also provide contact with Altmetric.com (start-up)
+> WB can develop a virtual set of content (feed) using Meta-data Harvesting Protocol, see https://www.openarchives.org/pmh/. This allows us to run a query on the WB database for specific search terms, using their meta-data (essentially we crawl the xml feed to harvest the right publications/information).  Tom will send us links for this virtual set. Unfortunately references/citations are not part of the meta-data, so we'll need to get that from the full text.  
+> Jose will send links to work by Leiden, DEC, Altmetric. He can also provide contact with Altmetric.com (start-up)
 
 ### Meeting 4 ###
 November 6,2015
