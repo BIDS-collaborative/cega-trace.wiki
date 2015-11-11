@@ -3,6 +3,28 @@
 [Course Update 1](#update-1)  
 [Meeting 3](#meeting-3)  
 [Meeting 4](#meeting-4)
+[Consultation](#consultation)
+
+### World Bank Consultation ###  
+November 11, 2015  
+Participants: Jose De Buerba, Thomas Breineder, Dav Clark, Woojin Jung, Temina Madon
+
+**Overview of relevant efforts at World Bank** 
++ The research dept (DEC) has examined impact of WB research on policy decision-making, by analyzing citations (JdB will share links). See http://elibrary.worldbank.org/doi/pdf/10.1596/1813-9450-6851
++ WB is working with Altmetric.com to look at citations in policy documents (e.g. using Doi, full text search, other handles). They have been successful in identifying policy citations of WB research reports, although this is an imperfect/preliminary effort that requires further QA (i.e. they are picking up items that are not WB). There may be some data that can be shared by Altmetric. Early findings are that Oxfam, others have cited WB research. 
++ Univ of Leiden - bibliometrics department: Ongoing study of where WB papers are cited in policy documents, then building citation maps to uncover which other institutions are citing WB research. (e.g. DFID, IMF)
++ WB does generic stuff too: qualitative analysis (i.e. annual "leadership" survey), download/view rates for policy docs
++ Of potential interest, NISO.org is developing working groups for altmetric standards - see Oct 2015 altmetrics conference in Amsterdam. WB participated in this.
+
+**For cega-trace project**
++ We should use Open Knowledge repository, which follows OAI protocols (with exposed meta-data): we can crawl whatever collections we are interested in. 
+
+**CEGA Follow-up**
+>> Send more detail about the research our design, with a specific request about how the WB can help us.  Jose will then get a contact on Operations side for cash transfers, to help us understand where project investments are best documented. In our 1-pager, we should include hypotheses to be tested-- e.g. are there temporal correlations between research reports and Bank investments? Is influence of research dispersed (across researchers/universities), or concentrated among elites? Are there geographic correlations?
+
+**WB Follow-up**
+>> WB can develop a virtual set of content (feed) using Meta-data Harvesting Protocol, see https://www.openarchives.org/pmh/. This allows us to run a query on the WB database for specific search terms, using their meta-data (essentially we crawl the xml feed to harvest the right publications/information).  Tom will send us links for this virtual set. Unfortunately references/citations are not part of the meta-data, so we'll need to get that from the full text.
+>> Jose will send links to work by Leiden, DEC, Altmetric. He can also provide contact with Altmetric.com (start-up)
 
 ### Meeting 4 ###
 November 6,2015
