@@ -10,7 +10,7 @@
 November 13, 2015  
 Participants: Dav Clark, Woojin Jung, Temina Madon, ,Fiona, Xavier Xiao, Yang Zhou(John), Zhichao Yang, Wing In Ng
 
-** This week’s task **
+**This week’s task**
 + text mining, start with click on txt links of documents on: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=, find a nice way to extract the policy document’s title, author name and published date. Also, extract the information of the papers/reports which cited the document. The outcome are expected to be excel sheet, forms refer to: Can any one upload the photo of today’s board and put the link here? (Jack, Xavier, John)
 +  1 page outline (which is on Google drive) , need everyone contribute to revise and derive a final form by next Wednesday (all)
 +  EDAM will send us the draft by Tuesday which is used to evaluation between teams and every one are supposed to work on that and finish it on Wednesday.(all)
