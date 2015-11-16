@@ -11,7 +11,8 @@ November 13, 2015
 Participants: Dav Clark, Woojin Jung, Temina Madon, ,Fiona, Xavier Xiao, Yang Zhou(John), Zhichao Yang, Wing In Ng
 
 **Week Task**
-+ text mining, start with click on txt links of documents on: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=, find a nice way to extract the policy document’s title, author name and published date. Also, extract the information of the papers/reports which cited the document. The outcome are expected to be excel sheet, forms refer to: Can any one upload the photo of today’s board and put the link here? (Jack, Xavier, John)
++ text mining, start with click on txt links of documents on: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=, find a nice way to extract the policy document’s title, author name and published date. Also, extract the information of the papers/reports which cited the document. The outcome are expected to be excel sheet, forms refer to:https://drive.google.com/drive/u/0/folders/0B9tHcQuMozKuaWFtQ3BKbHBEZzA
+Jack, Xavier, John)
 +  1 page outline (which is on Google drive: https://docs.google.com/document/d/1K_2VpMYOXdOHvYqp3drRcwUxgXCJYla-6nWb2JbeDiQ/edit) , need everyone contribute to revise and derive a final form by next Wednesday (all)
 +  EDAM will send us the draft by Tuesday which is used to evaluation between teams and every one are supposed to work on that and finish it on Wednesday.(all)
 +  Team Evaluation, on Git issue #14: https://github.com/BIDS-collaborative/cega-trace/issues/14, due on Monday. (all)
@@ -19,8 +20,6 @@ Participants: Dav Clark, Woojin Jung, Temina Madon, ,Fiona, Xavier Xiao, Yang Zh
 +  Schedule meeting with librarian.
 +  WB txt files link used .
 
-Meeting 5 Board 
-https://drive.google.com/drive/u/0/folders/0B9tHcQuMozKuaWFtQ3BKbHBEZzA
 
 ### World Bank Consultation ###
 November 11, 2015  
