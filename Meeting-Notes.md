@@ -18,7 +18,9 @@ Participants: Dav Clark, Woojin Jung, Temina Madon, ,Fiona, Xavier Xiao, Yang Zh
 +  google form made by Woojin, for next weeks meeting.
 +  Schedule meeting with librarian.
 +  WB txt files link used .
-/Users/zhichaoyang/Desktop/20151113_153744.jpg
+
+Meeting 5 Board 
+https://drive.google.com/drive/u/0/folders/0B9tHcQuMozKuaWFtQ3BKbHBEZzA
 
 ### World Bank Consultation ###
 November 11, 2015  
