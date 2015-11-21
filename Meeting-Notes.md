@@ -9,7 +9,8 @@
 
 **Meeting 6**
 November 20, 2015
-Participants: Dav Clark, Woojin Jung, Yang Zhou(John), Jiangjie Man(Jack), Zhichao Yang, Wing In Ng
+Participants: 
+Dav Clark, Woojin Jung, Yang Zhou(John), Jiangjie Man(Jack), Zhichao Yang, Wing In Ng
 
 Week Task
 * Modify the existing code to also scrape journal name from citations. Difficulties include the distinguishing between book citation and journal citation and dealing with inconsistently formatted citation.
