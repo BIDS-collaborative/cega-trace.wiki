@@ -5,6 +5,27 @@
 [Meeting 4](#meeting-4)  
 [Consultation](#world-bank-consultation)  
 [Meeting 5](#meeting-5)  
+[Meeting 6](#meeting-6)
+
+**Meeting 6**
+November 20, 2015
+Participants: Dav Clark, Woojin Jung, Yang Zhou(John), Jiangjie Man(Jack), Zhichao Yang, Wing In Ng
+
+Week Task
+* Modify the existing code to also scrape journal name from citations. Difficulties include the distinguishing between book citation and journal citation and dealing with inconsistently formatted citation.
+* Try to automize the process of obtaining the number that a paper is cited from google scholar with unofficial API.
+* Schedule a consultation with librarian as soon as possible.
+* Schedule a statistical consultation (might be Nov. 24 2-3pm) to discuss what kinds of statistical analysis we could do with existing data.
+* Obtain more data.
+* Follow up with the WB people.
+
+**Next Meeting:**
+Nov 30 Monday  3pm 
+Prepare for the final presentation.
+
+**Final Presentation:**
+Dec 03 Thursday 
+
 
 ### Meeting 5 ###
 November 13, 2015  
