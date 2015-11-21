@@ -16,7 +16,7 @@ Dav Clark, Woojin Jung, Yang Zhou(John), Jiangjie Man(Jack), Zhichao Yang, Wing 
 
 Week Task
 * Modify the existing code to also scrape journal name from citations. Difficulties include the distinguishing between book citation and journal citation and dealing with inconsistently formatted citation.
-* Try to automize the process of obtaining the number that a paper is cited from google scholar with unofficial API.
+* Try to automize the process of obtaining the information that how many times a paper has been cited from Google Scholar with API.
 * Schedule a consultation with librarian as soon as possible.
 * Schedule a statistical consultation (might be Nov. 24 2-3pm) to discuss what kinds of statistical analysis we could do with existing data.
 * Obtain more data.
