@@ -8,7 +8,9 @@
 [Meeting 6](#meeting-6)
 
 **Meeting 6**
+
 November 20, 2015
+
 Participants: 
 Dav Clark, Woojin Jung, Yang Zhou(John), Jiangjie Man(Jack), Zhichao Yang, Wing In Ng
 
