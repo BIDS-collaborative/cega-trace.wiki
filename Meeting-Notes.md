@@ -7,7 +7,7 @@
 [Meeting 5](#meeting-5)  
 [Meeting 6](#meeting-6)
 
-**Meeting 6**
+### Meeting 6 ###
 
 November 20, 2015
 
