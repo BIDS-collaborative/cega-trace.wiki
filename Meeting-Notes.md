@@ -6,6 +6,32 @@
 [Consultation](#world-bank-consultation)  
 [Meeting 5](#meeting-5)  
 [Meeting 6](#meeting-6)
+[Consultation](#statistical-consultation)
+
+
+
+### Statistical Consultation ###
+
+**November 24, 2015**
+
+**Participants:** 
+
+Yang Zhou (John), Jiangjie Man (Jack), Zhichao Yang, Wing In Ng
+
+**Expected Model:**
+* Features: paper title, author, publication year, country, key words
+* Response: citation, paper level
+* Linear regression model: gym (R package)
+* Visualization: ggplot or ShinyApp in R
+* Mapping tools: mySQL
+
+**Questions:** 
+
+1. Text mining: 
+Getting the information from txt files with different format seems tricky, can we automize the process of obtaining the information about citations from Google Scholar API?
+2. Feature and response quantification: 
+what our features and response should be? We need to be specify about them so that we can do the analysis with regression model.
+
 
 ### Meeting 6 ###
 
