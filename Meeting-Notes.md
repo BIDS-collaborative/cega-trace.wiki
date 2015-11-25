@@ -31,6 +31,11 @@ Yang Zhou (John), Jiangjie Man (Jack), Zhichao Yang, Wing In Ng
 
 2. Feature and response quantification: What should our features and response be? We need to be specify about them so that we can do the analysis with regression model.
 
+**Contact:** 
+* DLAB
+* Chris Paciorek: paciorek@stat.berkeley.edu
+
+
 
 ### Meeting 6 ###
 
