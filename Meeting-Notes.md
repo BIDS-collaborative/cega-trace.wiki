@@ -25,7 +25,7 @@ Jiangjie Man (Jack), Yang Zhou (John)
 * scholar.py can be helpful not only for getting the citation info but also for parsing the citation in to author name, Year, title, etc.
 
 **Procedure of extracting reference of txt file:**
-detection of file encode type -> decode -> locating the reference page -> parsing the reference (eliminate indents) -> Google Scholar API -> parsed citation info (BibTeX format) -> put extracted info into .csv/xml table.
+detection of file encode type -> decode(cover the txt file into UTF-8 decode format) -> locating the reference page -> parsing the reference (eliminate indents) -> Google Scholar API -> parsed citation info (BibTeX format) -> put extracted info into .csv/xml table.
  
 
 
