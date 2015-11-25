@@ -30,6 +30,7 @@ Yang Zhou (John), Jiangjie Man (Jack), Zhichao Yang, Wing In Ng
 1. Text analysis: 
 
 Getting the information from txt files with different format seems tricky, can we automize the process of obtaining the information about citations from Google Scholar API?
+
 2. Feature and response quantification: 
 
 what our features and response should be? We need to be specify about them so that we can do the analysis with regression model.
