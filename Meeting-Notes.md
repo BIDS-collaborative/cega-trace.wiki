@@ -7,6 +7,26 @@
 7. [Meeting 5](#meeting-5)  
 8. [Meeting 6](#meeting-6)
 9. [Consultation](#statistical-consultation)
+10. [Consultation](#DATA LAB-consultation)
+
+### DATA LAB-consultation ###
+**November 25, 2015**
+
+**Participants:** 
+
+Jiangjie Man (Jack), Yang Zhou (John)
+
+**Questions:** 
+1. Method of dealing with Chinese character encoding with python in txt file.
+2. Usage of Google Scholar API.
+
+**Dlab Suggestions:**
+* Try use charlet 2.3.0 for the encode detection and deal with Chinese character encoding.
+* scholar.py can be helpful not only for getting the citation info but also for parsing the citation in to author name, Year, title, etc.
+
+**Procedure of extracting reference of txt file:**
+detection of file encode type -> decode -> locating the reference page -> parsing the reference (eliminate indents) -> Google Scholar API -> parsed citation info (BibTeX format) -> put extracted info into .csv/xml table.
+ 
 
 
 
