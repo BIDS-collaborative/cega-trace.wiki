@@ -17,6 +17,7 @@
 Jiangjie Man (Jack), Yang Zhou (John)
 
 **Questions:** 
+
 1. Method of dealing with Chinese character encoding with python in txt file.
 
 2. Usage of Google Scholar API.
