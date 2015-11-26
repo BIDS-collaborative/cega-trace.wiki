@@ -42,7 +42,7 @@ Yang Zhou (John), Jiangjie Man (Jack), Zhichao Yang, Wing In Ng
 
 **Expected Model:**
 * Features: paper title, author, publication year, country, key words
-* Response: citation, paper level
+* Response: citation, paper level, countries, budget
 * Linear regression model: gym (R package)
 * Visualization: ggplot or ShinyApp in R
 * Mapping tools: mySQL
