@@ -23,7 +23,7 @@ Jiangjie Man (Jack), Yang Zhou (John)
 2. Usage of Google Scholar API.
 
 **Dlab Suggestions:**
-* Try use charlet 2.3.0 for the encode detection and deal with Chinese character encoding.
+* Try use chardet 2.3.0 for the encode detection and deal with Chinese character encoding.
 * scholar.py can be helpful not only for getting the citation info but also for parsing the citation in to author name, Year, title, etc.
 
 **Procedure of extracting reference of txt file:**
