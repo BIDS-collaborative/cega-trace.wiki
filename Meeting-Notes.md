@@ -1,13 +1,13 @@
 1. [Meeting 1](#meeting-1)  
 2. [Meeting 2](#meeting-2)  
-3. [Course Update 1](#update-1)  
-4. [Meeting 3](#meeting-3)  
-5. [Meeting 4](#meeting-4)  
-6. [Consultation](#world-bank-consultation)  
-7. [Meeting 5](#meeting-5)  
-8. [Meeting 6](#meeting-6)
-9. [Consultation](#statistical-consultation)
-10. [Consultation](#DATA LAB-consultation)
+3. [Meeting 3][Course Update 1](#update-1)  
+4. [Meeting 4](#meeting-3)  
+5. [Meeting 5](#meeting-4)  
+6. [Meeting 6][Consultation](#world-bank-consultation)  
+7. [Meeting 7](#meeting-5)  
+8. [Meeting 8](#meeting-6)
+9. [Meeting 9][Consultation](#statistical-consultation)
+10. [Meeting 10][Consultation](#DATA LAB-consultation)
 
 ### DATA LAB-consultation ###
 **November 25, 2015**
