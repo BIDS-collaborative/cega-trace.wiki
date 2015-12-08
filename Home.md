@@ -9,6 +9,8 @@ Please feel free to add pages and make updates or corrections. Weekly meetings a
 
 [Analyses](Analyses) - list of proposed analyses (+hypotheses)
 
+[Final Presentation] (https://docs.google.com/presentation/d/1xdUlq6SJ-6k-d6q0jxhVUoY6XT88NjwZPvIh6ARO4tQ/edit#slide=id.p4)
+
 ### Contributors
 
 Name  | github handle  | bio
