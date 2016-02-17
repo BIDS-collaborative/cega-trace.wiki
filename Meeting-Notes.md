@@ -42,7 +42,9 @@ Then for each text file's reference part, manually cut off whitespace and upload
  
 **Updates:**
 
-For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
+- For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
+- If text versions have weird formatting issues, use PDF versions, but save it as text files.
+
 
 ### DATA LAB-consultation ###
 **November 25, 2015**
