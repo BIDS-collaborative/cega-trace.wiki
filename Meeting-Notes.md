@@ -34,10 +34,12 @@ For everyone, start with downloading txt files from this site: https://openknowl
 - Zhichao: 49-54
 
 **Format (important!):**
+
 - Text file name: page_number-book_number (make sure the order is the same as the page on the website), for example, 19-1.txt.
 - Reference format: Name. Year. Title. Publication. Organization. Location. (There is a whitespace after each period, except the last one)
  
 **Updates:**
+
 For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
 
 ### DATA LAB-consultation ###
