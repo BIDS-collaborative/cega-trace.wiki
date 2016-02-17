@@ -37,13 +37,14 @@ Then for each text file's reference part, manually cut off whitespace and upload
 
 **Format (important!):**
 
-- Text file name: page_number-book_number (make sure the order is the same as the page on the website), for example, 19-1.txt.
+- Text file name: page_number-book_number (make sure the order is the same as the page on the website) Name, for example, 19-1 Sunny.txt.
 - Reference format: Name. Year. Title. Publication. Organization. Location. (There is a whitespace after each period, except the last one)
  
 **Updates:**
 
 - For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
 - If text versions have weird formatting issues, use PDF versions, but save it as text files.
+- for those txt files which have TWO space between each word, use "replace all" to replace the double space into single space.
 
 
 ### DATA LAB-consultation ###
