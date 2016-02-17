@@ -22,7 +22,9 @@ Dav, Woojin, Jack, John, Nicole, Stella, Fionn, Jenny, Sunny
 
 **Week Task:**
 
-For everyone, start with downloading txt files from this site: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=. Then for each text file's reference part, manually cut off whitespace and upload your text file to Google Drive (in **Data Collection/Individual Source Text Files** Folder). Also make sure you fill in **ID and Reference** for each book/report in **ID Sources** spreadsheet. This week's task is listed as below:
+For everyone, start with downloading txt files from this site: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=. 
+
+Then for each text file's reference part, manually cut off whitespace and upload your text file to Google Drive (in **Data Collection/Individual Source Text Files** Folder). Also make sure you fill in **ID and Reference** for each book/report in **ID Sources** spreadsheet. This week's task is listed as below:
 - John:1-6
 - Jack:7-12
 - Woojin:13-18
