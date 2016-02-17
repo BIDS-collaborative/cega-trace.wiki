@@ -1,3 +1,4 @@
+### Fall 2015 Meetings ###
 [Meeting 1](#meeting-1)  
 [Meeting 2](#meeting-2)  
 [Meeting 3 Course Update 1](#update-1)  
@@ -8,6 +9,36 @@
 [Meeting 8](#meeting-6)  
 [Meeting 9 Consultation](#statistical-consultation)  
 [Meeting 10 Consultation](#DATA LAB-consultation)
+
+### Spring 2016 Meetings ###
+[Meeting 1](#meeting-1)  
+
+### Meeting 1 ###
+**February 16, 2016**
+
+**Participants:**
+
+Dav, Woojin, Jack, John, Nicole, Stella, Fionn, Jenny, Sunny
+
+**Week Task:**
+
+For everyone, start with downloading txt files from this site: https://openknowledge.worldbank.org/discover?scope=%2F&query=%22cash+transfers%22&submit=. Then for each text file's reference part, manually cut off whitespace and upload your text file to Google Drive (in **Data Collection/Individual Source Text Files** Folder). Also make sure you fill in **ID and Reference** for each book/report in **ID Sources** spreadsheet. This week's task is listed as below:
+- John:1-6
+- Jack:7-12
+- Woojin:13-18
+- Sunny:19-24
+- Nicolie:25-30
+- Stella: 31-36
+- Jenny: 37-42
+- Fionn: 43-48
+- Zhichao: 49-54
+
+**Format (important!):**
+- Text file name: page_number-book_number (make sure the order is the same as the page on the website), for example, 19-1.txt.
+- Reference format: Name. Year. Title. Publication. Organization. Location. (There is a whitespace after each period, except the last one)
+ 
+**Updates:**
+For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
 
 ### DATA LAB-consultation ###
 **November 25, 2015**
