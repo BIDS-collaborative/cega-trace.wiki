@@ -39,7 +39,7 @@ Then for each text file's reference part, manually cut off whitespace and upload
 
 - For Sublime or Vim, you will find "Ctrl+J" quite useful.
 - Text file name: page_number-book_number (make sure the order is the same as the page on the website) Name, for example, 19-1 Sunny.txt.
-- Reference format: Name. Year. Title. Publication. Organization. Location. (There is a whitespace after each period, except the last one)
+- Reference format: Name. Year. Title. Publication. Organization. Location. 
  
 **Updates:**
 
