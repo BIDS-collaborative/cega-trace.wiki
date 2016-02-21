@@ -43,8 +43,7 @@ Then for each text file's reference part, manually cut off whitespace and upload
  
 **Updates:**
 
-- For convenience, we think it's better to leave a whitespace after every period. Sorry for the confusion on today's meeting!
-- If text versions have weird formatting issues, use PDF versions, but save it as text files.
+- If text versions have weird formatting issues, use **PDF** versions, but save it as text files.
 - for those txt files which have TWO space between each word, use "replace all" to replace the double space into single space.(Same as THREE spaces)
 - In case of not "Lost" when concatenating the sentences, always keep the PDF form as an reference.
 - Instead of using software to convert the PDF file into txt file, just try copy the reference part of the PDF file.
