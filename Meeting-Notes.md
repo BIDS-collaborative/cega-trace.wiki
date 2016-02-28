@@ -12,6 +12,28 @@
 
 ### Spring 2016 Meetings ###
 [Meeting 1](#meeting-1)  
+[Meeting 2](#meeting-2)
+
+
+###Meeting 2 ###
+**February 26, 2016**
+
+**Participants:**
+
+Dav, Woojin, Jack, John, Zhichao, Nicolie, Stella, Fionn, Dongjie Zhu, Jong-hwan Sun
+
+**Brief Summary:**
+
+Two milestones to be accomplished: A World Bank and development paper by March.15 ;  SSMART Grant proposal by March.28
+On top of building the database of WB policy citations, we want to expand our database to documents found in the UN and the OECD. We also want to expand the research database to entire peer-reviewed journals, and further edit the Finance database to include both Aid Data and Government investment( this requires more research , we want to look at international and "within-nation" funds). Upon the completion of databases, do statistical analysis ( Descriptive; Linear ; Machine Learning ; Network), as well as creating visualizations for our results. 
+
+Note: 2-3 people have devoted to help in writing codes to automatize the process of getting information from the openknowledge website, or web-scraping in general.  
+
+**Weekly Task:**
+For everyone, go back to the IDSources Google Sheet and fill out the new columns, this include ( title, handle number, URI, name). Also, save the original copies of the document ( both .pdf and .txt) if possible. The required format for these downloaded files are to be determined.  
+ 
+Take a minute to fill out the Task tracking, thus far we only have administrative tasks listed, technical parts are to be added later. 
+
 
 ### Meeting 1 ###
 **February 16, 2016**
