@@ -38,7 +38,8 @@ HOW TO FIND DOI: after you click a report, you see the abstract view and file do
 NOTE:: Not every document has the colored circle on display, if that's the case, try to Google search and get the document's DOI. If a document's DOI cannot be found after Google search, then simply fill in the handle number for that document. 
 
 When saving the original copy of the document, change the name to its DOI.txt ; if DOI cannot be found, name the original copy its handle number.txt
- 
+
+The DOI is more important than the title, so try to get that column filled.  
 If you have not add the abstract view of some document, you can just leave it blank. 
 Also, take a minute to fill out the Task tracking, thus far we only have administrative tasks listed, technical parts are to be added later. 
 
