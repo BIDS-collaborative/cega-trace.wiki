@@ -27,12 +27,20 @@ Dav, Woojin, Jack, John, Zhichao, Nicolie, Stella, Fionn, Dongjie Zhu, Jong-hwan
 Two milestones to be accomplished: A World Bank and development paper by March.15 ;  SSMART Grant proposal by March.28
 On top of building the database of WB policy citations, we want to expand our database to documents found in the UN and the OECD. We also want to expand the research database to entire peer-reviewed journals, and further edit the Finance database to include both Aid Data and Government investment( this requires more research , we want to look at international and "within-nation" funds). Upon the completion of databases, do statistical analysis ( Descriptive; Linear ; Machine Learning ; Network), as well as creating visualizations for our results. 
 
-Note: 2-3 people have devoted to help in writing codes to automatize the process of getting information from the openknowledge website, or web-scraping in general.  
+Note: 2-3 people will devote to help in writing codes to automatize the process of getting information from the openknowledge website and web-scraping in general.  
 
 **Weekly Task:**
-For everyone, go back to the IDSources Google Sheet and fill out the new columns, this include ( title, handle number, URI, name). Also, save the original copies of the document ( both .pdf and .txt) if possible. The required format for these downloaded files are to be determined.  
+For everyone, go back to the IDSources Google Sheet and fill out the new columns, this include ( title, category, DOI , handle number if necessary). Also, save the original copies of the document ( both .pdf and .txt). 
+
+category consists of policy research working paper, journal article, other paper, ... and more
+
+HOW TO FIND DOI: after you click a report, you see the abstract view and file downloads, scroll down the page until you see Author(s), and there will be a colored circle(ring) below. Next to the circle should say "tweeted by 1( or other number)" . Click on the "See more details" right below the circle, then you will see DOI.  
+NOTE:: Not every document has the colored circle on display, if that's the case, try to Google search and get the document's DOI. If a document's DOI cannot be found after Google search, then simply fill in the handle number for that document. 
+
+When saving the original copy of the document, change the name to its DOI.txt ; if DOI cannot be found, name the original copy its handle number.txt
  
-Take a minute to fill out the Task tracking, thus far we only have administrative tasks listed, technical parts are to be added later. 
+If you have not add the abstract view of some document, you can just leave it blank. 
+Also, take a minute to fill out the Task tracking, thus far we only have administrative tasks listed, technical parts are to be added later. 
 
 
 ### Meeting 1 ###
