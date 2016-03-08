@@ -22,3 +22,4 @@ Jiangjie Man (Jack) | @manjiangjie | Senior in CS
 Yang Zhou (John) | @YangZhou0417 | Senior in EECS
 Zhichao Yang |@zcyang123 | Senior in Statistics
 Wing In Ng | @nwingin | Junior in Statistics and IEOR
+Wanting Jin (Fionn) | @Fionn616 | Senior in Statistics
