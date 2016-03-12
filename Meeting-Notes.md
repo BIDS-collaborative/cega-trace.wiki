@@ -31,16 +31,16 @@ Due to the need of a project proposal so that Woojin can discuss it with the pro
 
 Grant Proposal of CEGA Project - both teams
 Contents:
-research questions (Woojin)
-aims, innovative parts (Woojin)
-why do this, current literature (Woojin)
-contributions, methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)
+-research questions (Woojin)
+-aims, innovative parts (Woojin)
+-why do this, current literature (Woojin)
+-contributions, methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)
 
 Aid Database - DB team
-use R/SQL to make some aid data analysis
-year recipient amount sector (CRS) make new variables 
-go to google drive folder  aid data >> CRS code.xls >> purpose code sheet  to find the sector.
-go to google drive folder  aid data >> data_process.R to get all the aid data.
+Use R/SQL to make some aid data analysis
+Year recipient amount sector (CRS) make new variables 
+Go to google drive folder  **aid data >> CRS code.xls >> purpose code sheet**  to find the sector.
+Go to google drive folder  **aid data >> data_process.R** to get all the aid data.
 NOTE:
 Make a WB aid sheet and two sub sheets about IDA and IBRD aid.
 
