@@ -30,7 +30,8 @@ Due to the need of a project proposal so that Woojin can discuss it with the pro
 **Task:**
 
 **Grant Proposal of CEGA Project - both teams**
-**Contents: contributions and methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)**
+
+Contents: contributions and methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)
 
 **Aid Database - DB team**
 
