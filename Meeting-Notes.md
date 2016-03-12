@@ -13,7 +13,35 @@
 ### Spring 2016 Meetings ###
 [Meeting 1](#meeting-1)  
 [Meeting 2](#meeting-2)
+[Meeting 4](#meeting-4)
 
+###Meeting 4 ###
+**March 11, 2016**
+
+**Participants:**
+
+Woojin, John, Nicolie, Stella, Fionn, Jong-hwan Sun
+
+**Brief Summary:**
+
+Due to the need of a project proposal so that Woojin can discuss it with the professor, both teams have to finish the methodology part of the proposal this weekend. Last week’s work and next week’s task are discussed.
+
+**Task:**
+
+Grant Proposal of CEGA Project - both teams
+Contents:
+research questions (Woojin)
+aims, innovative parts (Woojin)
+why do this, current literature (Woojin)
+contributions, methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)
+
+Aid Database - DB team
+use R/SQL to make some aid data analysis
+year recipient amount sector (CRS) make new variables 
+go to google drive folder  aid data >> CRS code.xls >> purpose code sheet  to find the sector.
+go to google drive folder  aid data >> data_process.R to get all the aid data.
+NOTE:
+Make a WB aid sheet and two sub sheets about IDA and IBRD aid.
 
 ###Meeting 2 ###
 **February 26, 2016**
