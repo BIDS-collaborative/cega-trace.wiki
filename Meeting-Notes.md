@@ -37,9 +37,8 @@ Contents:
 -contributions, methodology (both teams are responsible to write a paragraph to discuss the methodology for the present tasks, half page, due this weekend)
 
 Aid Database - DB team
-Use R/SQL to make some aid data analysis
-Year recipient amount sector (CRS) make new variables 
-Go to google drive folder  **aid data >> CRS code.xls >> purpose code sheet**  to find the sector.
+Use R/SQL to make some aid data analysis. From the aid data we are aiming at classifying the aid sectors with its CRS code, and calculate the total aid amount of a certain recipient in a certain year, about a certain sector.
+Go to google drive folder  **aid data >> CRS code.xls >> purpose code sheet**  to find the corresponding sector.
 Go to google drive folder  **aid data >> data_process.R** to get all the aid data.
 NOTE:
 Make a WB aid sheet and two sub sheets about IDA and IBRD aid.
