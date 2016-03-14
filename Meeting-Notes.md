@@ -27,7 +27,7 @@ Woojin, John, Nicolie, Stella, Fionn, Jong-hwan Sun
 
 Due to the need of a project proposal so that Woojin can discuss it with the professor, both teams have to finish the methodology part of the proposal this weekend. Last week’s work and next week’s task are discussed.
 
-**Task:**
+**Tasks:**
 
 **Grant Proposal of CEGA Project - both teams**
 
