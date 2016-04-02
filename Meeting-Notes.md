@@ -11,7 +11,7 @@
 [Meeting 10 Consultation](#DATA LAB-consultation)
 
 ### Spring 2016 Meetings ###
-[Meeting 1](#meeting-1)  
+[Meeting 1](#meeting-1)
 [Meeting 2](#meeting-2)
 [Meeting 4](#meeting-4)
 [Meeting 5](#meeting-5)
