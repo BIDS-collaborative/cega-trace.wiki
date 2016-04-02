@@ -15,6 +15,26 @@
 [Meeting 2](#meeting-2)
 
 [Meeting 4](#meeting-4)
+[Meeting 5](#meeting-5)
+
+###Meeting 5###
+**April 1, 2016**
+
+**Participants:**
+
+Woojin, Jack, John, Nicolie, Stella, Fionn, Jong-hwan Sun, Jenny
+
+**Next Week's task**
+- Go to google drive - > Data Collection -> Individual Source Text Files, and change the txt files' name into the numbers that match the ID Sources spread sheet column "new_id".
+e.g.: "1-1 John.txt" -> "1.txt".
+***Note：***
+For those file who do not have reference, simply create a empty file with the right name that match "new_id".
+
+**Meeting Time & Attendance**
+- Start from next Monday, all the absence should have a reasonable excuse and notified in advance on the Gitter or let Woojin know through private chat. 
+- All the team members are required to attend Monday's meeting. (3-4p Data Base, 4-5p Web Scraping)
+- For Friday's meeting, each group(data base, web scraping) select 1-2 member to have a meeting with Woojin and make sure everyone is on the same page.
+
 
 ###Meeting 4 ###
 **March 11, 2016**
