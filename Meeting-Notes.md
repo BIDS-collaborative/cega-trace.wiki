@@ -26,7 +26,7 @@ Woojin, Jack, John, Nicolie, Stella, Fionn, Jong-hwan Sun, Jenny
 
 **Next Week's task**
 - Go to google drive - > Data Collection -> Individual Source Text Files, and change the txt files' name into the numbers that match the ID Sources spread sheet column "new_id".
-e.g.: "1-1 John.txt" -> "1.txt".
+   e.g.: "1-1 John.txt" -> "1.txt".
 ***Note：***
 For those file who do not have reference, simply create a empty file with the right name that match "new_id".
 
